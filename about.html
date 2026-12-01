@@ -9,15 +9,11 @@
     <script src="js/main.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.ico">
-    <link rel="manifest" href="/site.webmanifest">
 </head>
 
 <body>
@@ -49,7 +45,11 @@
                 tidigare erfarenhet av att redigera bilder men endast i ett enklare syfte för egenbruk eller sociala
                 medier.
             </p>
-            <img src="images/portrait.png" alt="Bild på Elina">
+            <picture>
+                <source srcset="images/portrait.avif" type="image/avif">
+                <source srcset="images/portrait.webp" type="image/webp">
+            <img src="images/portrait.png" alt="Bild på Elina" width="1200" height="1492">
+            </picture>
         </section>
     </main>
 </body>

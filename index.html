@@ -2,26 +2,27 @@
 <html lang="sv">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bildredigering</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
+    <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-        rel="stylesheet">
+        media="print" onload="this.media='all'">
+
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.ico">
 </head>
 
 <body>
     <header class="header">
-        <!--lägg till LOGGA-->
         <div class="logo">
             <a href="index.html">
-                <img src="images/logo.svg" alt="Logotyp">
+                <img src="images/logo.svg" alt="Logotyp" width="93" height="93">
             </a>
         </div>
 
@@ -42,14 +43,14 @@
             <picture>
                 <source srcset="images/header.avif" type="image/avif">
                 <source srcset="images/header.webp" type="image/webp">
-                <img src="images/header.png" alt="headerbild" width="1440" height="830">
+                <img src="images/header.png" alt="headerbild" width="1440" height="830" fetchpriority="high">
             </picture>
         </section>
 
         <!--Bilder-->
         <section class="pictures">
             <div class="picture-intro">
-                <h2>Bildredigering</h2>
+                <h1>Bildredigering</h1>
                 <p>I detta projekt har jag arbetat med att skapa en enkel webbplats för att presentera mina bilder.
                     Redigeringen och komprimerningen av bilderna har skett i redigeringsverktyget Photopea.</p>
             </div>
@@ -69,7 +70,7 @@
                         <source srcset="images/bildserie005.avif" type="image/avif">
                         <source srcset="images/bildserie005.webp" type="image/webp">
                         <img src="images/bildserie005.png" alt="En mörk katt sitter på ett bord" width="1200"
-                            height="1600">
+                            height="1600" loading="lazy">
                     </picture>
                 </article>
 

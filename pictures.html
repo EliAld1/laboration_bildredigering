@@ -7,25 +7,22 @@
     <title>Bildredigering</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
+    <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-        rel="stylesheet">
+        media="print" onload="this.media='all'">
+
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.ico">
-    <link rel="manifest" href="/site.webmanifest">
 </head>
 
 <body>
     <header class="header">
-        <!--lägg till LOGGA-->
         <div class="logo">
             <a href="index.html">
-                <img src="images/logo.svg" alt="Logotyp">
+                <img src="images/logo.svg" alt="Logotyp" width="93" height="93">
             </a>
         </div>
 
@@ -51,8 +48,21 @@
                     filstorlek för webben utan att förlora för mycket kvalitet.</p>
             </div>
             <div class="card-2">
-                <img src="images/bildserie001.org.jpg" alt="Orginalbild på blomma med bergslandskap">
-                <img src="images/bildserie001.png" alt="Redigerad bild på blomma med bergslandskap">
+                <picture>
+                    <source srcset="images/bildserie001.org.avif" type="image/avif">
+                    <source srcset="images/bildserie001.org.webp" type="image/webp">
+                    <img src="images/bildserie001.org.jpg" alt="Orginalbild på blomma med bergslandskap" width="1700"
+                        height="1275">
+                </picture>
+
+                <picture>
+                    <source srcset="images/bildserie001.avif" type="image/avif">
+                    <source srcset="images/bildserie001.webp" type="image/webp">
+                    <img src="images/bildserie001.png" alt="Rosa blommor med berglandsskap i bakgrungen" width="1700"
+                        height="1275">
+                </picture>
+
+
                 <div class="card-text">
                     <h2>Bild 1</h2>
                     <p>Originalbilden föreställer ett bergslandskap med gröna sluttningar och lila blommor i fokus. I
@@ -65,8 +75,18 @@
                 </div>
             </div>
             <div class="card-2">
-                <img src="images/bildserie005.org.jpg" alt="Orginalbild mörk katt på bord">
-                <img src="images/bildserie005.png" alt="Redigerad bild mörk katt på bord">
+                <picture>
+                    <source srcset="images/bildserie005.org.avif" type="image/avif">
+                    <source srcset="images/bildserie005.org.webp" type="image/webp">
+                    <img src="images/bildserie005.org.jpg" alt="Orginalbild på mörk katt sitter på ett bord"
+                        width="1200" height="1600" loading="lazy">
+                </picture>
+                <picture>
+                    <source srcset="images/bildserie005.avif" type="image/avif">
+                    <source srcset="images/bildserie005.webp" type="image/webp">
+                    <img src="images/bildserie005.png" alt="Redigerad bild på mörk katt sitter på ett bord" width="1200"
+                        height="1600" loading="lazy">
+                </picture>
                 <div class="card-text">
                     <h2>Bild 2</h2>
                     <p>Originalbilden visar en långhårig katt i brungrå päls med två olika färger på ögonen. I den
@@ -76,8 +96,18 @@
                 </div>
             </div>
             <div class="card-2">
-                <img src="images/bildserie006.org.jpg" alt="Orginalbild vit och rosa blomma med insekt">
-                <img src="images/bildserie006.png" alt="Redigerad bild vit och rosa blomma med insekt">
+                <picture>
+                    <source srcset="images/bildserie006.org.avif" type="image/avif">
+                    <source srcset="images/bildserie006.org.webp" type="image/webp">
+                    <img src="images/bildserie006.org.jpg" alt="Orginalbild på vit och rosa blomma med insekt"
+                        width="1200" height="1600" loading="lazy">
+                </picture>
+                <picture>
+                    <source srcset="images/bildserie006.avif" type="image/avif">
+                    <source srcset="images/bildserie006.webp" type="image/webp">
+                    <img src="images/bildserie006.png" alt="Redigerad bild på vit och rosa blomma med insekt"
+                        width="1200" height="1600" loading="lazy">
+                </picture>
                 <div class="card-text">
                     <h2>Bild 3</h2>
                     <p>Originalbilden visar en blomma med vita blad och rosa kanter och med en mindre insekt placerad på
